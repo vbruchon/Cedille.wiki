@@ -54,5 +54,4 @@ https://user-images.githubusercontent.com/96528946/204551561-bade1e77-c1d1-425c-
 https://user-images.githubusercontent.com/96528946/204551586-4d0a0519-5ba7-4325-9d92-c1cab1922592.jpg
 
 Diagramme de classe
-
-![](Diagramme_Classe_Formation.drawio(1).png)
+https://github.com/vbruchon/Cedille/blob/main/Diagramme_Classe_Formation.drawio(1).png
