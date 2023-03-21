@@ -55,4 +55,4 @@ https://user-images.githubusercontent.com/96528946/204551586-4d0a0519-5ba7-4325-
 
 Diagramme de classe
 
-https://user-images.githubusercontent.com/96528946/204551845-e9500d51-7365-48e7-97ff-ca152a3f214c.png
+![](Diagramme_Classe_Formation.drawio(1).png)
